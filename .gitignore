@@ -1,0 +1,11 @@
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/stdout.txt
+backend/stderr.txt
+backend/install_log.txt
+backend/chroma_db/
+frontend/node_modules/
+frontend/.vite/
+frontend/dist/

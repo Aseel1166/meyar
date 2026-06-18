@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root{
+  --bg:#030806;
+  --bg-2:#07100d;
+
+  --fg:#F0F1EC;
+  --muted:#8D948F;
+  --muted-2:#6E7772;
+
+  --emerald:#58E6BE;
+  --emerald-2:#B7FFE7;
+  --emerald-strong:#43D7AD;
+  --emerald-deep:#0F2F25;
+
+  --gold:#E8C96A;
+  --gold-2:#F5DD8A;
+
+  --warn:#E8C96A;
+  --bad:#D96B6B;
+  --good:#58E6BE;
+
+  --border:rgba(232,201,106,.14);
+  --border-soft:rgba(232,201,106,.08);
+
+  --card:rgba(10,22,18,.82);
+  --inset:rgba(232,201,106,.035);
+
+  --shadow:0 30px 80px rgba(0,0,0,.42);
+
+  --radius:24px;
+  --radius-sm:14px;
+  --container:1180px;
+
+  --sans:"Inter",sans-serif;
+  --serif:"Cormorant Garamond",serif;
+}
+
+*{box-sizing:border-box}
+
+html,body{
+  margin:0;
+  padding:0;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+  font-family:var(--sans);
+  color:var(--fg);
+  background:
+    radial-gradient(circle at 50% 8%, rgba(46,242,179,.14), transparent 38%),
+    radial-gradient(circle at 84% 18%, rgba(232,201,106,.20), transparent 34%),
+    radial-gradient(circle at 12% 22%, rgba(46,242,179,.08), transparent 34%),
+    radial-gradient(circle at 75% 70%, rgba(232,201,106,.09), transparent 36%),
+    #030806;
+  background-attachment:fixed;
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+  letter-spacing:-.01em;
+  position:relative;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+  background:
+    linear-gradient(rgba(232,201,106,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232,201,106,.035) 1px, transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(ellipse 70% 55% at 50% 0%, #000, transparent 72%);
+}
+
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+  background:
+    radial-gradient(circle at 50% 45%, transparent 35%, rgba(0,0,0,.42) 100%);
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+button{font-family:inherit}
+
+h1,h2,h3{
+  font-family:var(--serif);
+  letter-spacing:-.035em;
+  margin:0;
+  color:var(--fg);
+}
+
+h1{
+  font-size:clamp(52px,7vw,90px);
+  line-height:.95;
+  font-weight:600;
+}
+
+.hero h1 .sub-head{
+  font-size:.88em;
+  line-height:1;
+}
+
+h2{
+  font-size:clamp(26px,3vw,36px);
+  line-height:1;
+  font-weight:600;
+}
+
+h3{
+  font-size:20px;
+  line-height:1.15;
+  font-weight:600;
+  margin:8px 0 6px;
+}
+
+p{
+  line-height:1.6;
+  margin:0;
+}
+
+.muted{color:var(--muted)}
+.small{font-size:12px}
+.center{text-align:center}
+.accent{color:var(--gold)}
+
+.grad{
+  background:linear-gradient(
+    120deg,
+    #58E6BE 0%,
+    #B7FFE7 30%,
+    #E8C96A 68%,
+    #F5DD8A 100%
+  );
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.grid-bg{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+  opacity:.42;
+}
+
+main{
+  position:relative;
+  z-index:1;
+  width:min(var(--container),92%);
+  margin:0 auto;
+  padding-bottom:30px;
+}
+
+#upload,
+#how,
+#regulations,
+#results{
+  scroll-margin-top:84px;
+}
+
+.reveal{
+  animation:rise .5s ease both;
+}
+
+@keyframes rise{
+  from{
+    opacity:0;
+    transform:translateY(14px);
+  }
+  to{
+    opacity:1;
+    transform:none;
+  }
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{
+    animation:none!important;
+    transition:none!important;
+  }
+
+  html{scroll-behavior:auto}
+}
