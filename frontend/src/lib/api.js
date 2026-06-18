@@ -1,6 +1,6 @@
 import { analysis as mockAnalysis } from "../data/analysis";
 
-const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:8000";
+const API_BASE = (import.meta.env.VITE_API_URL || "http://localhost:8000").replace(/﻿/g, "").trim();
 const TIMEOUT_MS = 180_000; // 3 minutes — Claude can take a while on large PDFs
 
 /**
