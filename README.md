@@ -1,5 +1,7 @@
 # MEYAR — Saudi Contract Compliance Agent
 
+🌐 **Live Demo:** [https://meyar-sda.vercel.app](https://meyar-sda.vercel.app)
+
 Upload a PDF contract. MEYAR extracts every clause, matches it against the Saudi Government Tenders and Procurement Law (GTPL) using RAG, and returns a structured compliance report with scores, risks, recommendations, and a ready-to-send negotiation letter.
 
 ---
